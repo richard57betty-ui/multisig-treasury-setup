@@ -1,6 +1,6 @@
 {
   "name": "multisig-treasury-setup",
-  "version": "0.1.0-incomplete",
+  "version": "1.0.0",
   "description": "2-of-3 multisig Stellar treasury configuration tool",
   "main": "server.js",
   "scripts": {
